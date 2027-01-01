@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials*.json
+client_secret*.json
+token*.json
+data/
+*.db
+.venv/
+__pycache__/
+*.pyc

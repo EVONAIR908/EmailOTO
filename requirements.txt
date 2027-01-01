@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+streamlit>=1.40
+openai
+python-dotenv
+requests
